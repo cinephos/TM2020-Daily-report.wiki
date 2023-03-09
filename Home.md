@@ -23,4 +23,6 @@ In order to reach **CHECKPOINT 1** from a different computer via smb, go to the 
 
 `dotnet run remote`
 
+_Note: My Autosaves directory contains 1.5Gb data in 1200 files. Processed locally, it takes 8 seconds. Processed from a different computer via WiFi, it takes 3 minutes._
+
 
