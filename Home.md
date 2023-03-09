@@ -15,3 +15,12 @@ From a terminal, jump to the project's directory and run the following commands:
 
 **Next step:** You need to edit `Definitions.cs` file which contains all configuration variables. 
 
+In order to reach **CHECKPOINT 1** on your local gaming PC, go the project's directory and run the following terminal command:
+
+`dotnet run`
+
+In order to reach **CHECKPOINT 1** from a different computer via smb, go to the project's directory run the following terminal command:
+
+`dotnet run remote`
+
+
