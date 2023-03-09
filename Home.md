@@ -1,6 +1,6 @@
 # Welcome to the TM2020 Daily report wiki!
 
-The cs project is not included. If you are using VS code, it can be created by following this procedure:
+The cs project file `.csproj`is not included. If you are using VS code, it can be created by following this procedure:
 
 From a terminal, jump to the project's directory and run the following commands:
 
