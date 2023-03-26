@@ -49,7 +49,9 @@ In order to reach **CHENKPOINT 2** you need to switch to python! Make sure that 
 
 **Next step:** You need to edit the `Defynitions.py` file. You can find instructions in it. Remember that some files need to be the same as in `Definitions.cs` file. 
 
-**Next step:** Considering that you setup the file's variables correctly, you may now run (whatever way you run your python programs) the file `CheckPoint_2.py`
+**Next step:** Considering that you setup the file's variables correctly, you may now run (whatever way you run your python programs) the file `TM_Daily_report.py`
+
+_The API request getting map data from Nadeo servers has a limit of 100 maps per request. Between consecutive requests, a sleep time of 2 seconds is implemented in order to avoid flooding Nadeo with API requests._
 
 And that's it for the time being. Still works in progress for the completion of this project.
 
