@@ -33,6 +33,8 @@ In order to reach **CHENKPOINT 2** you need to switch to python! Make sure that 
 
 `import csv`
 
+`import datetime`
+
 `import http.client`
 
 `import json`
