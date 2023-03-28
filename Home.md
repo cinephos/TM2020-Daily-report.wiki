@@ -57,6 +57,8 @@ _Note: My Autosaves directory contains 1.5Gb data in 1200 files. Processed local
 
 If you have previously run the c# program, then the python part updates the local map file and the local PBs file. Depending on how many new maps there are, this procedure may take some seconds to complete.
 
+If the c# part of this project has returned an autosaves file, then the python program processes it and renames it. 
+
 _The API request getting map data from Nadeo servers has a limit of 100 maps per request. Between consecutive requests, a sleep time of 2 seconds is implemented in order to avoid flooding Nadeo with API requests._
 
 The output includes data for all PBs achieved within the last 24 hours.
