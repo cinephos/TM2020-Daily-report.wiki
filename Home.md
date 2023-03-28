@@ -51,7 +51,11 @@ _Note: My Autosaves directory contains 1.5Gb data in 1200 files. Processed local
 
 **Next step:** You need to edit the `Defynitions.py` file. You can find instructions in it. Remember that some files need to be the same as in `Definitions.cs` file. 
 
-**Next step:** Considering that you setup the file's variables correctly, you may now run (whatever way you run your python programs) the file `TM_Daily_report.py`. From a terminal, jump into the project's directory and type `python3 TM_Daily_report.py`. If you have previously run the c# program, then the python part updates the local map file and the local PBs file. Depending on how many new maps there are, this procedure may take some seconds to complete.
+**Next step:** Considering that you setup the file's variables correctly, you may now run (whatever way you run your python programs) the file `TM_Daily_report.py`. From a terminal, jump into the project's directory and type 
+
+`python3 TM_Daily_report.py`
+
+If you have previously run the c# program, then the python part updates the local map file and the local PBs file. Depending on how many new maps there are, this procedure may take some seconds to complete.
 
 _The API request getting map data from Nadeo servers has a limit of 100 maps per request. Between consecutive requests, a sleep time of 2 seconds is implemented in order to avoid flooding Nadeo with API requests._
 
